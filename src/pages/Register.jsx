@@ -7,7 +7,6 @@ import background from "../assets/background.png";
 function Register() {
   const [fullName, setFullName] = useState("");
   const [email, setEmail] = useState("");
-  const [role, setRole] = useState("Operateur");
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
   const [message, setMessage] = useState("");
@@ -86,20 +85,6 @@ function Register() {
               onChange={(e) => setEmail(e.target.value)}
               required
             />
-          </div>
-
-          <div className="register-input">
-            <UserPlus size={21} />
-            <select
-              value={role}
-              onChange={(e) => setRole(e.target.value)}
-              className="role-select"
-              required
-            >
-              <option value="Administrateur">Administrateur</option>
-              <option value="Technicien">Technicien</option>
-              <option value="Operateur">Opérateur</option>
-            </select>
           </div>
 
           <div className="register-input">
